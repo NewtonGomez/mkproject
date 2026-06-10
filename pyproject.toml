@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mkproject"
+version = "1.0.0"
+description = "A JSON-driven CLI tool to bootstrap Python projects and Git repositories."
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "GPLv3"}
+authors = [
+    {name = "Enrique Gómez"}
+]
+dependencies = [
+    "requests>=2.25.1"
+]
+
+[project.scripts]
+mkproject = "mkproject.cli:main"

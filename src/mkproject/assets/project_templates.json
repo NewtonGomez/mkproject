@@ -1,0 +1,46 @@
+{
+  "lib": {
+    "dirs": ["src", "tests", "docs", "examples"],
+    "files": {
+      "README.md": "# {name}\n\nLibrary Description.\n",
+      ".gitignore": "__pycache__/\n*.py[cod]\nbuild/\ndist/\n*.egg-info/\nvenv/\n.env\n",
+      "requirements.txt": "",
+      "pyproject.toml": "[build-system]\nrequires = [\"setuptools>=61.0\"]\nbuild-backend = \"setuptools.build_meta\"\n"
+    }
+  },
+  "sci": {
+    "dirs": ["data/raw", "data/processed", "models", "scripts", "src", "docs"],
+    "files": {
+      "README.md": "# {name}\n\nResearch project or data science.\n",
+      ".gitignore": "__pycache__/\n*.py[cod]\nvenv/\n.env\ndata/raw/*\ndata/processed/*\n!data/**/.gitkeep\nmodels/*\n!models/.gitkeep\n",
+      "requirements.txt": "numpy\npandas\nscikit-learn\nmatplotlib\n"
+    }
+  },
+  "gui": {
+    "dirs": ["assets", "ui", "core", "tests", "docs"],
+    "files": {
+      "README.md": "# {name}\n\nApplication with graphical interface\n",
+      ".gitignore": "__pycache__/\n*.py[cod]\nvenv/\n.env\n",
+      "requirements.txt": "",
+      "main.py": "def main():\n    print(\"Iniciando GUI...\")\n\nif __name__ == \"__main__\":\n    main()\n"
+    }
+  },
+  "cli": {
+    "dirs": ["{name}", "tests", "docs"],
+    "files": {
+      "README.md": "# {name}\n\nCommand Line Tool (CLI).\n",
+      ".gitignore": "__pycache__/\n*.py[cod]\nbuild/\ndist/\n*.egg-info/\nvenv/\n.env\n",
+      "requirements.txt": "click\n",
+      "__main__.py": "import sys\n\ndef main():\n    print(f\"Ejecutando {name}...\")\n\nif __name__ == \"__main__\":\n    main()\n"
+    }
+  },
+  "scrap": {
+    "dirs": ["spiders", "data/raw", "logs", "utils"],
+    "files": {
+      "README.md": "# {name}\n\nWeb scraping and data extraction project.\n",
+      ".gitignore": "__pycache__/\n*.py[cod]\nvenv/\n.env\nlogs/*\n!logs/.gitkeep\ndata/raw/*\n!data/**/.gitkeep\n",
+      "requirements.txt": "requests\nbeautifulsoup4\nscrapy\n",
+      "main.py": "def main():\n    print(\"Iniciando extracción de datos...\")\n\nif __name__ == \"__main__\":\n    main()\n"
+    }
+  }
+}
